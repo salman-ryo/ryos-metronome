@@ -1,0 +1,37 @@
+# ─── Gradle ───────────────────────────────────────────────────────────────────
+*.iml
+.gradle/
+/build/
+**/build/
+/captures/
+
+# ─── Local machine config (never share these) ─────────────────────────────────
+local.properties
+*.keystore
+*.jks
+
+# ─── Android Studio / IntelliJ ────────────────────────────────────────────────
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetDropDown.xml
+/.idea/migrations.xml
+
+# ─── Native build ─────────────────────────────────────────────────────────────
+.externalNativeBuild/
+.cxx/
+
+# ─── OS files ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── APK / AAB outputs (we manually copy what we want into /releases) ─────────
+/app/build/outputs/
+
+# ─── Keep our releases folder ─────────────────────────────────────────────────
+!releases/
+!releases/**
